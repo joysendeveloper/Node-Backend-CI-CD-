@@ -1,0 +1,14 @@
+[
+  {
+    "id": "62fd6790-552f-4ec0-9581-5fb60bd9d343",
+    "name": "Laptop",
+    "price": 10000,
+    "description": ""
+  },
+  {
+    "id": "9854d1fe-5bb1-4423-a50e-bb630c36cb2d",
+    "name": "Phone",
+    "price": 45000,
+    "description": ""
+  }
+]
